@@ -2,7 +2,7 @@
 
 # Vamsi Krishna
 
-**B.Tech in Computer Science Engineering | 3rd Year | Web Developer | Machine Learning & AI Enthusiast**
+**B.Tech in Computer Science Engineering | Final Year | AI Engineer | Full Stack Developer | Founder of HeloqAI | Machine Learning & AI Enthusiast**
 
 Welcome to my personal GitHub repository! I am passionate about technology, development, and solving real-world problems with innovative software solutions. Below, you'll find details about my projects, professional experience, and links to connect with me.
 
