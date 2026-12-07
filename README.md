@@ -255,7 +255,7 @@ Satya Institute of Technology and Management · JNTU-GV
 
 I'm interested in software engineering opportunities, product development and collaborations where I can contribute, learn and build impactful solutions.
 
-<a href="mailto:saivamsikrishna3515@email.com">
+<a href="mailto:vsaivamsikrishna.vadlamani@email.com">
 <img src="https://img.shields.io/badge/Contact%20Me-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
