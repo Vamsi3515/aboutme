@@ -109,20 +109,18 @@ AI-powered product intelligence and shopping assistance.
 </td>
 <td width="50%" valign="top">
 
-<h3>smartmark</h3>
+### 📄 ChatPDF.ai
+An AI SaaS application focused on interacting with PDF documents.
 
-<a href="https://github.com/Vamsi3515/smartmark">
-<img src="https://img.shields.io/badge/Explore%20Repository-181717?style=flat-square&logo=github" />
-</a>
+[View Repository](https://github.com/Vamsi3515/chatpdf.ai)
 
-A bookmark management application built around user authentication and realtime data.
+</td>
+<td width="50%" valign="top">
 
-- Bookmark organization
-- Authentication and session management
-- Database access policies
-- Realtime synchronization
+### 🧩 AI Agents
+A collection of experiments and implementations exploring AI agents.
 
-**Technologies:** Next.js, TypeScript, Supabase, PostgreSQL
+[View Repository](https://github.com/Vamsi3515/ai-agents)
 
 </td>
 </tr>
@@ -138,19 +136,6 @@ A bookmark management application built around user authentication and realtime 
 An earlier AI product initiative developed during my undergraduate years.
 
 A formative product-building experience involving AI, application development and turning an idea into a working product.
-
-</td>
-<td width="50%" valign="top">
-
-<h3>UltraMind</h3>
-
-<a href="https://ultramind.life/">
-<img src="https://img.shields.io/badge/Visit%20Product-181717?style=flat-square&logo=safari" />
-</a>
-
-A product focused on measuring aspects of everyday activity and understanding patterns in how people live.
-
-My professional engineering experience includes mobile and backend contributions.
 
 </td>
 </tr>
