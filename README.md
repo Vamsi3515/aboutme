@@ -46,36 +46,42 @@ I particularly enjoy working at the intersection of engineering and product thin
 - **AI integration:** Exploring and implementing AI-powered workflows and intelligent application features.
 - **Ownership and learning:** Comfortable exploring unfamiliar technologies, debugging problems and taking ideas toward implementation.
 
-## Professional Experience
+
+## 💼 Professional Experience
 
 ### Software Engineer — UltraMind
+**Remote | 2026 – Present**
 
-*Product Engineering · Mobile & Backend Development*
+- Contributing to the development of a technology product across mobile application and backend systems.
+- Developing and enhancing application features and backend integrations.
+- Working with APIs, application data workflows, and platform capabilities.
+- Collaborating on product engineering and implementation.
 
-Contributing to the engineering of a product focused on measuring and understanding everyday activity and patterns.
-
-Areas of involvement include:
-
-- Mobile application development and platform integrations.
-- Backend development and application data workflows.
-- Working with device capabilities and background processing.
-- Integrating services and supporting product functionality.
-
-*Company product: [UltraMind](https://ultramind.life/)*
-
-### Founder & Product Builder — HeloqAI
-
-*Independent Product Development*
-
-Founded and developed an AI-focused product initiative during my undergraduate journey.
-
-This experience gave me exposure to the broader product-building process: identifying a problem, shaping an idea, developing application functionality and bringing different technical components together.
-
-The original product is no longer hosted as a live service.
-
-**Project reference:** [HeloqAI on GitHub](https://github.com/Vamsi3515/HeloqAi-Public)
+[🌐 Website](https://ultramind.life/)
 
 ---
+
+### Software Development Intern — iQuadra
+**Remote | July 2025 – March 2026**
+
+**Project: Bug Sprint**
+
+- Worked on backend development using **Python** and **FastAPI**.
+- Worked on debugging and resolving software issues.
+- Gained hands-on experience with API development and backend workflows.
+- Contributed to implementing and improving project functionality.
+
+---
+
+### Founder & Product Builder — HeloqAI
+**Independent Project**
+
+- Founded and developed an AI-focused product initiative.
+- Worked on turning a product idea into a functional application.
+- Explored AI integration, application development, and end-to-end product implementation.
+
+[🔗 GitHub Repository](https://github.com/Vamsi3515/HeloqAi-Public)
+
 
 ## Products & Selected Work
 
