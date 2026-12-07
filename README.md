@@ -83,30 +83,36 @@ I particularly enjoy working at the intersection of engineering and product thin
 [🔗 GitHub Repository](https://github.com/Vamsi3515/HeloqAi-Public)
 
 
-## Products & Selected Work
-
-A selection of products and applications I've developed or contributed to.
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>intelvereAI</h3>
+### 🤖 intelvereAI
+AI-powered product intelligence and shopping assistant.
 
-<a href="https://github.com/Vamsi3515/intelvereAI">
-<img src="https://img.shields.io/badge/Explore%20Repository-181717?style=flat-square&logo=github" />
-</a>
+- AI-assisted product discovery and comparison.
+- Product insights and intelligent recommendations.
+- Full-stack product development.
 
-AI-powered product intelligence and shopping assistance.
-
-- Product discovery and comparison
-- AI-assisted product recommendations
-- Product question-answering workflows
-- Utility calculators and decision-support features
-
-**Technologies:** Next.js, React, TypeScript, AI integrations
+[View Repository](https://github.com/Vamsi3515/intelvereAI)
 
 </td>
+<td width="50%" valign="top">
+
+### 🧠 HeloqAI
+An independent AI product initiative.
+
+- Product ideation and development.
+- AI integration and application engineering.
+- End-to-end product-building experience.
+
+[View Repository](https://github.com/Vamsi3515/HeloqAi-Public)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📄 ChatPDF.ai
@@ -124,41 +130,54 @@ A collection of experiments and implementations exploring AI agents.
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>HeloqAI</h3>
-
-<a href="https://github.com/Vamsi3515/HeloqAi-Public">
-<img src="https://img.shields.io/badge/Project%20Reference-181717?style=flat-square&logo=github" />
-</a>
-
-An earlier AI product initiative developed during my undergraduate years.
-
-A formative product-building experience involving AI, application development and turning an idea into a working product.
-
-</td>
-</tr>
 </table>
 
 ## More Engineering Projects
 
-Beyond my featured products, I've explored different areas of software engineering through independent projects, collaborative development and technical experimentation.
+### 🔖 SmartMark
+A bookmark management application built with Next.js, TypeScript, and Supabase.
 
-| Project | Area | Repository |
-|---|---|---|
-| ChatPDF.ai | AI-powered SaaS application | [View](https://github.com/Vamsi3515/chatpdf.ai) |
-| Social Chat App | Social and messaging application | [View](https://github.com/Vamsi3515/social-chat-app) |
-| AI Agents | AI and agent-based experimentation | [View](https://github.com/Vamsi3515/ai-agents) |
-| Codeverse | Software development project | [View](https://github.com/Vamsi3515/codeverse) |
-| Droply | Application development | [View](https://github.com/Vamsi3515/droply) |
-| Body ML Service | Machine learning service | [View](https://github.com/Vamsi3515/body-ml-service) |
-| Swiggy Clone | Food delivery application recreation | [View](https://github.com/Vamsi3515/Swiggy-Clone) |
-| Project Proposal Platform | Collaborative web application | [View](https://github.com/Vamsi3515/project-proposal-web-collab) |
-| Projects Hub | Collection of development projects | [View](https://github.com/Vamsi3515/projectshub) |
-| Projects Archive | Additional project collection | [View](https://github.com/Vamsi3515/projects) |
+- Supabase-backed data storage.
+- PostgreSQL Row Level Security (RLS).
+- Real-time database capabilities.
 
-*The project proposal platform was collaborative work. The project links represent work and repositories, not a claim of sole authorship for every contribution.*
+[View Repository](https://github.com/Vamsi3515/smartmark)
+
+### 💬 Social Chat App
+A social messaging application.
+
+[View Repository](https://github.com/Vamsi3515/social-chat-app)
+
+### 🤝 Project Proposal Web Collaboration
+A collaborative platform for managing student project proposals.
+
+[View Repository](https://github.com/Vamsi3515/project-proposal-web-collab)
+
+### 📦 Droply
+An application development project.
+
+[View Repository](https://github.com/Vamsi3515/droply)
+
+### 🧬 Body ML Service
+A machine learning service project.
+
+[View Repository](https://github.com/Vamsi3515/body-ml-service)
+
+### 🍔 Swiggy Clone
+A food delivery application clone.
+
+[View Repository](https://github.com/Vamsi3515/Swiggy-Clone)
+
+### 💻 Codeverse
+A software development project.
+
+[View Repository](https://github.com/Vamsi3515/codeverse)
+
+### 📚 Projects Hub
+A collection of project development work.
+
+[View Repository](https://github.com/Vamsi3515/projectshub)
+
 
 ## Earlier Web Development Projects
 
