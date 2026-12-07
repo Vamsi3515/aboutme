@@ -1,113 +1,275 @@
-![Vamsi Krishna's Profile]("https://github.com/Vamsi3515/aboutme/blob/main/profile.png") 
+ <div align="center">
+
+<img src="https://drive.google.com/thumbnail?id=139y3IHQBhRR6xjwtUCnYy5UcOPek6sjE&sz=w1000" width="155" alt="Vamsi Krishna" />
 
 # Vamsi Krishna
 
-**B.Tech in Computer Science Engineering | Final Year | AI Engineer | Full Stack Developer | Founder of HeloqAI | Machine Learning & AI Enthusiast**
+### Software Engineer · Full-Stack & AI Product Engineer
 
-Welcome to my personal GitHub repository! I am passionate about technology, development, and solving real-world problems with innovative software solutions. Below, you'll find details about my projects, professional experience, and links to connect with me.
+**Building products. Engineering solutions. Turning ideas into software.**
 
----
+I work across mobile, web, backend systems and AI integrations, with a focus on building practical products that solve real-world problems.
 
-## 🧑‍💻 **About Me**
+<br/>
 
-- **Name**: Vamsi Krishna
-- **Degree**: B.Tech in Computer Science Engineering (3rd Year)
-- **Interests**: Web Development, Machine Learning, Android Development, AI
-- **Experience**: Developed projects in Django, Python, Java, React, NodeJS, Machiene Learning, AI and more. Participated in SIH 2023 & 2024.
+<a href="https://github.com/Vamsi3515">
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/vamsi-krishna-profile">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:saivamsikrishna3515@email.com">
+<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
----
+<br/><br/>
 
-## 💼 **Professional Experience**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Full-Stack+Product+Development;Mobile+%26+Backend+Engineering;AI-Powered+Application+Development;From+Ideas+to+Working+Products" alt="Engineering interests" />
 
-### RecipeShare - A Recipe Sharing Platform
-A full-fledged recipe sharing platform with user interaction features such as:
-- Create, edit, and favorite posts
-- Comment on recipes and follow authors
-- Search for recipes, like and rate posts
-- Responsive design
-
-**Tech Stack**: Django, JavaScript, HTML/CSS
-
-[GitHub Repository](https://github.com/me50/Vamsi3515/tree/web50/projects/2020/x/capstone/)
+</div>
 
 ---
 
-### College Website Project
-A comprehensive college website featuring:
-- Student and faculty portals
-- Chatbot, events, news, and updates
-- Virtual Reality (VR) tour of the college
+## About Me
 
-**Tech Stack**: Web Development (HTML/CSS/JS), VR Integration
+I'm a Computer Science graduate and Software Engineer who enjoys building software products from the ground up.
 
-[GitHub Repository](https://github.com/vamsikrishna/college-website)
+My experience spans product development, mobile applications, web technologies, backend services, database integration, and AI-powered features.
 
----
+I particularly enjoy working at the intersection of engineering and product thinking: understanding a problem, designing a practical solution, and bringing it to life through software.
 
-### Twitter-Like Social Network
-A fully functional Twitter-like social network website designed for CS50W.
+**What I bring to a team:**
 
-- **Key Features**:
-  - Create and edit posts
-  - Like/Unlike posts
-  - Profile page with followers/following functionality
-  - Paginated posts and a feed of followed users
+- **Product engineering:** Experience contributing to real-world software products in a startup environment.
+- **Full-stack development:** Working across application interfaces, APIs, backend services and databases.
+- **Mobile development:** Building mobile experiences and integrating native platform capabilities.
+- **AI integration:** Exploring and implementing AI-powered workflows and intelligent application features.
+- **Ownership and learning:** Comfortable exploring unfamiliar technologies, debugging problems and taking ideas toward implementation.
 
-**Tech Stack**: Django, JavaScript, HTML/CSS  
-[GitHub Repository](https://github.com/me50/Vamsi3515/tree/web50/projects/2020/x/network)
+## Professional Experience
 
----
+### Software Engineer — UltraMind
 
-### Online Auction Site
-An auction platform where users can create listings, bid on items, and manage auctions.
+*Product Engineering · Mobile & Backend Development*
 
-- **Key Features**:
-  - Create, edit, and close auctions
-  - Bid on listings
-  - Watchlist functionality
-  - User authentication and category-based browsing
+Contributing to the engineering of a product focused on measuring and understanding everyday activity and patterns.
 
-**Tech Stack**: Django, JavaScript, HTML/CSS  
-[GitHub Repository](https://github.com/me50/Vamsi3515/tree/web50/projects/2020/x/commerce)
+Areas of involvement include:
 
----
+- Mobile application development and platform integrations.
+- Backend development and application data workflows.
+- Working with device capabilities and background processing.
+- Integrating services and supporting product functionality.
 
-### Email Client with API Integration
-A single-page email client using Django and JavaScript.
+*Company product: [UltraMind](https://ultramind.life/)*
 
-- **Key Features**:
-  - Compose, send, and reply to emails
-  - View emails in Inbox, Sent, and Archive folders
-  - Archive and unarchive emails
+### Founder & Product Builder — HeloqAI
 
-**Tech Stack**: Django, JavaScript, HTML/CSS  
-[GitHub Repository](https://github.com/me50/Vamsi3515/tree/web50/projects/2020/x/mail)
+*Independent Product Development*
+
+Founded and developed an AI-focused product initiative during my undergraduate journey.
+
+This experience gave me exposure to the broader product-building process: identifying a problem, shaping an idea, developing application functionality and bringing different technical components together.
+
+The original product is no longer hosted as a live service.
+
+**Project reference:** [HeloqAI on GitHub](https://github.com/Vamsi3515/HeloqAi-Public)
 
 ---
 
-### Wiki Encyclopedia
-A dynamic, user-editable encyclopedia built using Django.
+## Products & Selected Work
 
-- **Key Features**:
-  - Create and edit encyclopedia entries using Markdown
-  - Search functionality with exact and substring matches
-  - Random page access
+A selection of products and applications I've developed or contributed to.
 
-**Tech Stack**: Django, HTML/CSS  
-[GitHub Repository](https://github.com/me50/Vamsi3515/tree/web50/projects/2020/x/wiki)
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>intelvereAI</h3>
+
+<a href="https://github.com/Vamsi3515/intelvereAI">
+<img src="https://img.shields.io/badge/Explore%20Repository-181717?style=flat-square&logo=github" />
+</a>
+
+AI-powered product intelligence and shopping assistance.
+
+- Product discovery and comparison
+- AI-assisted product recommendations
+- Product question-answering workflows
+- Utility calculators and decision-support features
+
+**Technologies:** Next.js, React, TypeScript, AI integrations
+
+</td>
+<td width="50%" valign="top">
+
+<h3>smartmark</h3>
+
+<a href="https://github.com/Vamsi3515/smartmark">
+<img src="https://img.shields.io/badge/Explore%20Repository-181717?style=flat-square&logo=github" />
+</a>
+
+A bookmark management application built around user authentication and realtime data.
+
+- Bookmark organization
+- Authentication and session management
+- Database access policies
+- Realtime synchronization
+
+**Technologies:** Next.js, TypeScript, Supabase, PostgreSQL
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>HeloqAI</h3>
+
+<a href="https://github.com/Vamsi3515/HeloqAi-Public">
+<img src="https://img.shields.io/badge/Project%20Reference-181717?style=flat-square&logo=github" />
+</a>
+
+An earlier AI product initiative developed during my undergraduate years.
+
+A formative product-building experience involving AI, application development and turning an idea into a working product.
+
+</td>
+<td width="50%" valign="top">
+
+<h3>UltraMind</h3>
+
+<a href="https://ultramind.life/">
+<img src="https://img.shields.io/badge/Visit%20Product-181717?style=flat-square&logo=safari" />
+</a>
+
+A product focused on measuring aspects of everyday activity and understanding patterns in how people live.
+
+My professional engineering experience includes mobile and backend contributions.
+
+</td>
+</tr>
+</table>
+
+## More Engineering Projects
+
+Beyond my featured products, I've explored different areas of software engineering through independent projects, collaborative development and technical experimentation.
+
+| Project | Area | Repository |
+|---|---|---|
+| ChatPDF.ai | AI-powered SaaS application | [View](https://github.com/Vamsi3515/chatpdf.ai) |
+| Social Chat App | Social and messaging application | [View](https://github.com/Vamsi3515/social-chat-app) |
+| AI Agents | AI and agent-based experimentation | [View](https://github.com/Vamsi3515/ai-agents) |
+| Codeverse | Software development project | [View](https://github.com/Vamsi3515/codeverse) |
+| Droply | Application development | [View](https://github.com/Vamsi3515/droply) |
+| Body ML Service | Machine learning service | [View](https://github.com/Vamsi3515/body-ml-service) |
+| Swiggy Clone | Food delivery application recreation | [View](https://github.com/Vamsi3515/Swiggy-Clone) |
+| Project Proposal Platform | Collaborative web application | [View](https://github.com/Vamsi3515/project-proposal-web-collab) |
+| Projects Hub | Collection of development projects | [View](https://github.com/Vamsi3515/projectshub) |
+| Projects Archive | Additional project collection | [View](https://github.com/Vamsi3515/projects) |
+
+*The project proposal platform was collaborative work. The project links represent work and repositories, not a claim of sole authorship for every contribution.*
+
+## Earlier Web Development Projects
+
+My earlier development work includes several web applications built while learning and applying full-stack concepts.
+
+- **RecipeShare:** A recipe-sharing platform with posts, comments, favorites and ratings.
+- **Social Network:** A Twitter-style application with posts, likes, profiles and follower feeds.
+- **Online Auction:** An auction application with listings, bidding and watchlists.
+- **Email Client:** A web-based email application with inbox, sent and archive functionality.
+- **Wiki Encyclopedia:** A user-editable encyclopedia with Markdown-based entries and search.
+
+These projects are available through my [CS50 coursework repository](https://github.com/me50/Vamsi3515).
 
 ---
 
-## 💻 **Skills Highlighted in These Projects**
+## Technical Toolkit
 
-- **Languages**: Python, Java, JavaScript, HTML/CSS, C
-- **Frameworks**: Django, React
-- **Technologies**: Machine Learning, AI, Web Development, API Integration, VR
-- **Tools**: Git, Docker, Jupyter Notebooks
+**Languages**
 
+<p>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
+<img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+</p>
 
-## 📫 **Let's Connect**
+**Frontend & Mobile**
 
-- [LinkedIn](https://www.linkedin.com/in/vamsi-krishna-profile)
-- [GitHub](https://github.com/vamsikrishna)
-- [Email](mailto:saivamsikrishna3515@email.com)
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
+<img src="https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+</p>
+
+**Backend & Databases**
+
+<p>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+</p>
+
+**AI, Development & Tools**
+
+<p>
+<img src="https://img.shields.io/badge/AI%20Integrations-7C3AED?style=flat-square" />
+<img src="https://img.shields.io/badge/Machine%20Learning-102230?style=flat-square" />
+<img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+</p>
+
+---
+
+## Education & Achievements
+
+**B.Tech — Computer Science and Engineering**
+
+Satya Institute of Technology and Management · JNTU-GV
+
+- Academic percentage: 75.54%
+- NPTEL Programming in C — Elite + Silver
+- NPTEL Python Data Structures and Algorithms — Top 5%
+- JNTU-GV Generative AI Hackathon — Top 5 among 248 participants
+- Smart India Hackathon participant
+- e-Yantra IIT Bombay — 96/100
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Vamsi3515&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" height="165" alt="GitHub statistics" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vamsi3515&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" height="165" alt="Most used languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's Build Something Meaningful
+
+I'm interested in software engineering opportunities, product development and collaborations where I can contribute, learn and build impactful solutions.
+
+<a href="mailto:saivamsikrishna3515@email.com">
+<img src="https://img.shields.io/badge/Contact%20Me-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<sub>Curiosity drives ideas. Engineering brings them to life.</sub>
+
+</div>
