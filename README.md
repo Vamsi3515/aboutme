@@ -108,7 +108,7 @@ An independent AI product initiative.
 - AI integration and application engineering.
 - End-to-end product-building experience.
 
-[View Repository](https://github.com/Vamsi3515/HeloqAi-Public)
+[View Repository](https://github.com/Vamsi3515/heloqai-production)
 
 </td>
 </tr>
